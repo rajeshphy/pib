@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-01T09:34:56.236154+00:00
-summary: "Quarterly Estimates of Gross Domestic Product for the Second Quarter (julyseptember) of 202627: Quarterly Estimates of Gross Domestic Product for the Second..."
-run_time_ist: "3:04PM"
+date: 2026-12-01T16:24:16.441975+00:00
+summary: "National Conference on Rasaushadhies Begins at CARI Jhansi; CCRAS Abhyudaya Darshan 2...: National Conference on Rasaushadhies Begins at CARI Jhansi; CCRAS A..."
+run_time_ist: "9:54PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 3:04PM</p>
+  <p class="post-meta">Headline Digest: 9:54PM</p>
 
 <ul class="digest-points">
-  <li><strong>Quarterly Estimates of Gross Domestic Product for the Second Quarter (july-september) of 2026-27:</strong> Quarterly Estimates of Gross Domestic Product for the Second Quarter (july-september) of 2026-27.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343758&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Cabinet-delegated alternative mechanism approves asset monetisation proposals of Cent...:</strong> Cabinet-delegated alternative mechanism approves asset monetisation proposals of Cent....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344230&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>NLMC extends registration and bid submission timelines for e-auction of 5.12-acre pri...:</strong> NLMC extends registration and bid submission timelines for e-auction of 5.12-acre pri....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344231&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>CCRAS Organises Nationwide Open House ‘Abhyudaya Darshan 2026’ on 58th Foundation Day:</strong> CCRAS Organises Nationwide Open House ‘Abhyudaya Darshan 2026’ on 58th Foundation Day.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344219&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Prime Minister shares an article on the deep cultural and civilisational ties between...:</strong> Prime Minister shares an article on the deep cultural and civilisational ties between....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344203&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>National Conference on Rasaushadhies Begins at CARI Jhansi; CCRAS Abhyudaya Darshan 2...:</strong> National Conference on Rasaushadhies Begins at CARI Jhansi; CCRAS Abhyudaya Darshan 2....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344517&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>CAQM&#x27;s 144th Enforcement Task Force Meeting reviews Compliance Status and Enforcement...:</strong> CAQM&#x27;s 144th Enforcement Task Force Meeting reviews Compliance Status and Enforcement....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344502&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Around 300 students participate in creative and literary activities at Namo Ghat:</strong> Around 300 students participate in creative and literary activities at Namo Ghat.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344500&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Revamped e-Anudaan Portal https://eanudaan.dosje.gov.in/ Simplifies Grant-in-Aid Proc...:</strong> Revamped e-Anudaan Portal https://eanudaan.dosje.gov.in/ Simplifies Grant-in-Aid Proc....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344498&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Field Operation for Population Enumeration under Phase II of Census 2027 commences in...:</strong> Field Operation for Population Enumeration under Phase II of Census 2027 commences in....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344487&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "3:04PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2343758&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Quarterly Estimates of Gross Domestic Product for the Second Quarter (july-september) of 2026-27</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344230&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Cabinet-delegated alternative mechanism approves asset monetisation proposals of Cent...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344231&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NLMC extends registration and bid submission timelines for e-auction of 5.12-acre pri...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344219&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CCRAS Organises Nationwide Open House ‘Abhyudaya Darshan 2026’ on 58th Foundation Day</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344203&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister shares an article on the deep cultural and civilisational ties between...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344201&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">TRAI releases “The Standards of Quality of Service of Access (Wireline and Wireless) ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344200&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Chief Minister of Meghalaya meets Prime Minister</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344199&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Chief Minister of Goa meets Prime Minister</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344154&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MY Bharat&#x27;s Week 11 of &#x27;Nasha Mukt Yuva for Viksit Bharat&#x27; campaign mobilises over 2....</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344145&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India’s Progress towards Poverty Reduction and Inclusive Growth</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344517&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Conference on Rasaushadhies Begins at CARI Jhansi; CCRAS Abhyudaya Darshan 2...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344502&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CAQM&#x27;s 144th Enforcement Task Force Meeting reviews Compliance Status and Enforcement...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344500&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Around 300 students participate in creative and literary activities at Namo Ghat</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344498&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Revamped e-Anudaan Portal https://eanudaan.dosje.gov.in/ Simplifies Grant-in-Aid Proc...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344487&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Field Operation for Population Enumeration under Phase II of Census 2027 commences in...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344484&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MoU signed between CICT and Kashi Tamil Sangam to promote Tamil language learning in ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344476&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Educational Aspirations to Greater Opportunities</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344472&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Western Air Command: Commanders’ Conference – 2026</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344468&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Paddy Harvesting Season 2026 ends; Reduction of over 90% in Cumulative Paddy Farm Fir...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344460&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">On Day 4 of Kashi Tamil Sangamam, the first batch of student delegates from Tamil Nad...</a></li>
 </ul>
 
 </details>
