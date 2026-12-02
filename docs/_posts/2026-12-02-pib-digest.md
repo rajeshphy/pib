@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-02T12:31:49.460408+00:00
+date: 2026-12-02T16:25:22.929139+00:00
 summary: "Prime Minister hails passage of landmark Bills in Lok Sabha; calls it fulfillment of aspirations pending for 3040 years: Prime Minister hails passage of land..."
-run_time_ist: "6:01PM"
+run_time_ist: "9:55PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 6:01PM</p>
+  <p class="post-meta">Headline Digest: 9:55PM</p>
 
 <ul class="digest-points">
   <li><strong>Prime Minister hails passage of landmark Bills in Lok Sabha; calls it fulfillment of aspirations pending for 30-40 years:</strong> Prime Minister hails passage of landmark Bills in Lok Sabha; calls it fulfillment of aspirations pending for 30-40 years.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344574&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Engineering Services Examination, 2025:</strong> Engineering Services Examination, 2025.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344849&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Dr Jagannath Nayak takes over as Chairman, DRDO:</strong> Dr Jagannath Nayak takes over as Chairman, DRDO.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344846&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: Th...:</strong> NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: Th....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344823&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>India Enters the High Human Development Category:</strong> India Enters the High Human Development Category.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344817&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Text of PM&#x27;s remarks in the Rajya Sabha:</strong> Text of PM&#x27;s remarks in the Rajya Sabha.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344974&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>AI-Powered ‘Samajik Sahayak’ to Bridge Language Barriers and Simplify Access to Socia...:</strong> AI-Powered ‘Samajik Sahayak’ to Bridge Language Barriers and Simplify Access to Socia....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344945&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>MyGov Brings Young Space Enthusiasts Closer to India&#x27;s Space Journey Through ISRO Vis...:</strong> MyGov Brings Young Space Enthusiasts Closer to India&#x27;s Space Journey Through ISRO Vis....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344917&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Empowering Young Aspirations Through Educational Assistance under PM-YASASVI:</strong> Empowering Young Aspirations Through Educational Assistance under PM-YASASVI.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344907&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -28,15 +28,15 @@ run_time_ist: "6:01PM"
 
 <ul class="source-list">
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344574&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister hails passage of landmark Bills in Lok Sabha; calls it fulfillment of aspirations pending for 30-40 years</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344849&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Engineering Services Examination, 2025</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344846&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Dr Jagannath Nayak takes over as Chairman, DRDO</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344823&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: Th...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344817&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India Enters the High Human Development Category</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344802&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Over 1 lakh students are learning the teachings of the Thirukkural under Kashi Tamil ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344747&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">IndiaAI Mission and National Cancer Grid Launch CATCH 2.0 to Accelerate AI-Driven Inn...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344736&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India&#x27;s Coal Sector Records Strong Growth in November 2026: Production Up 4.2%, Offta...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344712&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Over 23,000 promotions have been cleared during the last 12 years of the Modi Governm...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344709&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Lok Sabha Speaker Pays Floral Tributes to Former Speaker, Lok Sabha, Shri Manohar Jos...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344974&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Text of PM&#x27;s remarks in the Rajya Sabha</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344945&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">AI-Powered ‘Samajik Sahayak’ to Bridge Language Barriers and Simplify Access to Socia...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344917&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MyGov Brings Young Space Enthusiasts Closer to India&#x27;s Space Journey Through ISRO Vis...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344907&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Empowering Young Aspirations Through Educational Assistance under PM-YASASVI</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344906&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Day 5 of Kashi Tamil Sangamam 5.0 - Third batch of delegates comprising media persons...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344905&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">6th National Apex Committee Meeting under the Urban Challenge Fund held today</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344903&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Day 5 of Kashi Tamil Sangaman 5.0 - Around 300 students participate in creative activ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344894&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Empowering Women Entrepreneurship Through Financial Assistance under VISVAS</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344890&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Inauguration of the Toda Embroidery Cluster:</a></li>
 </ul>
 
 </details>
