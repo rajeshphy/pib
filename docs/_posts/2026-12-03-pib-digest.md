@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-03T10:33:08.198647+00:00
-summary: "Dr Jagannath Nayak takes over as Chairman, DRDO: Dr Jagannath Nayak takes over as Chairman, DRDO. Sources: [1]"
-run_time_ist: "4:03PM"
+date: 2026-12-03T16:42:39.980452+00:00
+summary: "President of India Presents National Awards for the Empowerment of Persons With Disabilities for the Year 2026: President of India Presents National Awards f..."
+run_time_ist: "10:12PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 4:03PM</p>
+  <p class="post-meta">Headline Digest: 10:12PM</p>
 
 <ul class="digest-points">
-  <li><strong>Dr Jagannath Nayak takes over as Chairman, DRDO:</strong> Dr Jagannath Nayak takes over as Chairman, DRDO.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344846&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Aatmanirbhar Bharat: MoD inks Rs 767 crore contract for Self-Propelled Mine Buriers f...:</strong> Aatmanirbhar Bharat: MoD inks Rs 767 crore contract for Self-Propelled Mine Buriers f....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345158&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>From Financial Constraints to Academic Confidence:</strong> From Financial Constraints to Academic Confidence.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345139&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Raksha Mantri to grace Ambassadors’ Roundtable Conference ahead of Aero India 2027:</strong> Raksha Mantri to grace Ambassadors’ Roundtable Conference ahead of Aero India 2027.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345135&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>DRI seizes 21.54 kg heroin in Tamil Nadu; two persons arrested:</strong> DRI seizes 21.54 kg heroin in Tamil Nadu; two persons arrested.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345119&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>President of India Presents National Awards for the Empowerment of Persons With Disabilities for the Year 2026:</strong> President of India Presents National Awards for the Empowerment of Persons With Disabilities for the Year 2026.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345103&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>CSIR-CRRI Hosts One-Day Workshop in Amaravati on Road Infrastructure Development, Sus...:</strong> CSIR-CRRI Hosts One-Day Workshop in Amaravati on Road Infrastructure Development, Sus....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345398&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>50 Crore People in India Lifted Out of Poverty, H.D. Kumaraswamy Terms It an Extraord...:</strong> 50 Crore People in India Lifted Out of Poverty, H.D. Kumaraswamy Terms It an Extraord....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345378&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>“Parliamentary passage of landmark Women’s Reservation Bill marks Historic Milestone ...:</strong> “Parliamentary passage of landmark Women’s Reservation Bill marks Historic Milestone ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345375&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>India Targets $1 Trillion in Exports in Current Financial Year: Union Minister of Com...:</strong> India Targets $1 Trillion in Exports in Current Financial Year: Union Minister of Com....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345368&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "4:03PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2344846&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Dr Jagannath Nayak takes over as Chairman, DRDO</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345158&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Aatmanirbhar Bharat: MoD inks Rs 767 crore contract for Self-Propelled Mine Buriers f...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345139&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Financial Constraints to Academic Confidence</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345135&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Raksha Mantri to grace Ambassadors’ Roundtable Conference ahead of Aero India 2027</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345119&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRI seizes 21.54 kg heroin in Tamil Nadu; two persons arrested</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345110&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Governor of Himachal Pradesh meets Prime Minister</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345108&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Ayush Minister Inaugurates Two Medicinal Plant Gardens in Delhi</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345103&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">President of India Presents National Awards for the Empowerment of Persons With Disab...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345101&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Shram Samvad: Mumbai Suburban (East) &amp; (West) Regional Level Capacity-Building and Aw...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345096&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC, India takes suo motu cognizance of the reported deaths of two students at IIT R...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345103&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">President of India Presents National Awards for the Empowerment of Persons With Disabilities for the Year 2026</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345398&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CSIR-CRRI Hosts One-Day Workshop in Amaravati on Road Infrastructure Development, Sus...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345378&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">50 Crore People in India Lifted Out of Poverty, H.D. Kumaraswamy Terms It an Extraord...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345375&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">“Parliamentary passage of landmark Women’s Reservation Bill marks Historic Milestone ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345368&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India Targets $1 Trillion in Exports in Current Financial Year: Union Minister of Com...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345358&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PM to visit Andhra Pradesh and Tamil Nadu from 4-6 December</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345356&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Day 6 of Kashi Tamil Sangamam 5.0: Third batch of delegates, comprising Writers and M...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345340&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Shri Gajendra Singh Shekhawat Chairs First Meeting of Reconstituted Na...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345331&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">5th India-Tanzania Joint Defence Cooperation Committee Meeting Concludes in Jaipur</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345322&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Lok Sabha Records 180% Productivity During Second Part of Eighth Session of 18th Lok ...</a></li>
 </ul>
 
 </details>
