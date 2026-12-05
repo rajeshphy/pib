@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-05T17:24:58.411273+00:00
+date: 2026-12-05T21:57:21.957817+00:00
 summary: "AgriStack Building Digital Public Infrastructure for Indian Agriculture: AgriStack Building Digital Public Infrastructure for Indian Agriculture. Sources: [1]"
-run_time_ist: "10:54PM"
+run_time_ist: "3:27AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 10:54PM</p>
+  <p class="post-meta">Headline Digest: 3:27AM</p>
 
 <ul class="digest-points">
   <li><strong>AgriStack - Building Digital Public Infrastructure for Indian Agriculture:</strong> AgriStack - Building Digital Public Infrastructure for Indian Agriculture.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345904&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
