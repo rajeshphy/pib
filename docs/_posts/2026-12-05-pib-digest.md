@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-05T12:26:44.606288+00:00
-summary: "Nuclear Science for Agricultural Prosperity: 7 New Advanced Crop Varieties Notified, Taking Barcs Contribution to 79 Var...: Nuclear Science for Agricultural..."
-run_time_ist: "5:56PM"
+date: 2026-12-05T17:24:58.411273+00:00
+summary: "AgriStack Building Digital Public Infrastructure for Indian Agriculture: AgriStack Building Digital Public Infrastructure for Indian Agriculture. Sources: [1]"
+run_time_ist: "10:54PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 5:56PM</p>
+  <p class="post-meta">Headline Digest: 10:54PM</p>
 
 <ul class="digest-points">
-  <li><strong>Nuclear Science for Agricultural Prosperity: 7 New Advanced Crop Varieties Notified, Taking Barcs Contribution to 79 Var...:</strong> Nuclear Science for Agricultural Prosperity: 7 New Advanced Crop Varieties Notified, Taking Barcs Contribution to 79 Var....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345879&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Union Agriculture Minister Shri Shivraj Singh Chouhan Launches Initiative to Develop ...:</strong> Union Agriculture Minister Shri Shivraj Singh Chouhan Launches Initiative to Develop ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346017&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Project Himank Marks Its 42nd Raising Day in Leh:</strong> Project Himank Marks Its 42nd Raising Day in Leh.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346015&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Steel Output and Demand Rises in April–November 2026:</strong> Steel Output and Demand Rises in April–November 2026.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346003&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate &#x27;Quantum&#x27; tea...:</strong> Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate &#x27;Quantum&#x27; tea....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346002&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>AgriStack - Building Digital Public Infrastructure for Indian Agriculture:</strong> AgriStack - Building Digital Public Infrastructure for Indian Agriculture.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345904&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Day 8 of Kashi Tamil Sangamam 5.0: 4th batch of delegates from Tamil Nadu, representi...:</strong> Day 8 of Kashi Tamil Sangamam 5.0: 4th batch of delegates from Tamil Nadu, representi....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346071&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Union Minister of State Smt. Raksha Khadse Underscores Importance of Promoting Emergi...:</strong> Union Minister of State Smt. Raksha Khadse Underscores Importance of Promoting Emergi....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346067&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Day 8 of Kashi Tamil Sangamam 5.0: National Book Trust organises educational and crea...:</strong> Day 8 of Kashi Tamil Sangamam 5.0: National Book Trust organises educational and crea....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346052&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Global Peace Is Possible Only Through a Change in the Thoughts and Conduct of Every I...:</strong> Global Peace Is Possible Only Through a Change in the Thoughts and Conduct of Every I....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346048&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "5:56PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345879&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Nuclear Science for Agricultural Prosperity: 7 New Advanced Crop Varieties Notified, Taking Barcs Contribution to 79 Var...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346017&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Agriculture Minister Shri Shivraj Singh Chouhan Launches Initiative to Develop ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345904&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">AgriStack - Building Digital Public Infrastructure for Indian Agriculture</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346071&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Day 8 of Kashi Tamil Sangamam 5.0: 4th batch of delegates from Tamil Nadu, representi...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346067&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister of State Smt. Raksha Khadse Underscores Importance of Promoting Emergi...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346052&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Day 8 of Kashi Tamil Sangamam 5.0: National Book Trust organises educational and crea...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346048&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Global Peace Is Possible Only Through a Change in the Thoughts and Conduct of Every I...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346033&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Kimberley Process Plenary Adopts Four Administrative Decisions to Strengthen Secretar...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346029&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister greets the people of Israel and the Jewish community across the world ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346017&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Agriculture Minister Shri Shivraj Singh Chouhan launches initiative to develop ...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346015&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Project Himank Marks Its 42nd Raising Day in Leh</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346003&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Steel Output and Demand Rises in April–November 2026</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346002&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Dr Jitendra Singh launches 23, in addition to earlier 23, Undergraduate &#x27;Quantum&#x27; tea...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345984&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Third National Wellbeing Conclave to be held on Dec 6–7, 2026 at IIT Ropar</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345962&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister Shri Narendra Modi addresses a gathering during inauguration of Welspu...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345963&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NIA Jaipur Receives 79 Rare Ayurveda Manuscripts from Kerala’s Ashtavaidyan Pulamanth...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345957&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Vice-President graces 74th Annual Convocation of Panjab University; calls upon gradua...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345955&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC, India takes suo motu cognizance of reported plight of as many as 71 Indian work...</a></li>
 </ul>
 
 </details>
