@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-06T17:23:55.574507+00:00
+date: 2026-12-06T21:59:05.972515+00:00
 summary: "AB PMJAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing Indias Commitment to Universal Health Cove...: AB PMJAY Achieves Historic Milest..."
-run_time_ist: "10:53PM"
+run_time_ist: "3:29AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 10:53PM</p>
+  <p class="post-meta">Headline Digest: 3:29AM</p>
 
 <ul class="digest-points">
   <li><strong>AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing Indias Commitment to Universal Health Cove...:</strong> AB PM-JAY Achieves Historic Milestone of 50 Crore Ayushman Cards, Reinforcing Indias Commitment to Universal Health Cove....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346163&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
