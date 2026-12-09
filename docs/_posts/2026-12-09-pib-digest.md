@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-09T17:11:06.389052+00:00
+date: 2026-12-09T23:38:41.954409+00:00
 summary: "Cabinet approves National Policy for Heritage PublicPrivate Partnerships to transform Indias heritage landscape: Cabinet approves National Policy for Heritag..."
-run_time_ist: "10:41PM"
+run_time_ist: "5:08AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 10:41PM</p>
+  <p class="post-meta">Headline Digest: 5:08AM</p>
 
 <ul class="digest-points">
   <li><strong>Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape:</strong> Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347434&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
