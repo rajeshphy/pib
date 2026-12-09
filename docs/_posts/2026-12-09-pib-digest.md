@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-09T11:49:40.828401+00:00
-summary: "Strengthening Urban Water Security through Ecological Approaches: India Shares Key In...: Strengthening Urban Water Security through Ecological Approaches: I..."
-run_time_ist: "5:19PM"
+date: 2026-12-09T17:11:06.389052+00:00
+summary: "Cabinet approves National Policy for Heritage PublicPrivate Partnerships to transform Indias heritage landscape: Cabinet approves National Policy for Heritag..."
+run_time_ist: "10:41PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 5:19PM</p>
+  <p class="post-meta">Headline Digest: 10:41PM</p>
 
 <ul class="digest-points">
-  <li><strong>Strengthening Urban Water Security through Ecological Approaches: India Shares Key In...:</strong> Strengthening Urban Water Security through Ecological Approaches: India Shares Key In....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347518&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>CSIR-NIScPR signed MoUs with North East Centre for Technology Application and Reach, ...:</strong> CSIR-NIScPR signed MoUs with North East Centre for Technology Application and Reach, ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347513&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Lokpal of India commemorates International Anti-Corruption Day through engagement wit...:</strong> Lokpal of India commemorates International Anti-Corruption Day through engagement wit....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347509&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Ancient flower fossil from Gujarat amber reveals new clues to evolution of flowering ...:</strong> Ancient flower fossil from Gujarat amber reveals new clues to evolution of flowering ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347506&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Union Minister for Law and Justice Shri Arjun Ram Meghwal addresses the 13th Meeting ...:</strong> Union Minister for Law and Justice Shri Arjun Ram Meghwal addresses the 13th Meeting ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347475&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape:</strong> Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347434&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>From Social Exclusion To Economic Empowerment:</strong> From Social Exclusion To Economic Empowerment.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347773&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Lok Sabha Speaker Calls for Collective Efforts to Bring Healthcare and Dignity to The...:</strong> Lok Sabha Speaker Calls for Collective Efforts to Bring Healthcare and Dignity to The....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347742&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>MY Bharat&#x27;s ‘Viksit Bharat Yuva Samvad - Nari Shakti Edition’ commences in Uttar Prad...:</strong> MY Bharat&#x27;s ‘Viksit Bharat Yuva Samvad - Nari Shakti Edition’ commences in Uttar Prad....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347740&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Day 12 of Kashi Tamil Sangamam 5.0: 6th batch of delegates, comprising women from Tam...:</strong> Day 12 of Kashi Tamil Sangamam 5.0: 6th batch of delegates, comprising women from Tam....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347720&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "5:19PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347518&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Strengthening Urban Water Security through Ecological Approaches: India Shares Key In...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347513&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CSIR-NIScPR signed MoUs with North East Centre for Technology Application and Reach, ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347509&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Lokpal of India commemorates International Anti-Corruption Day through engagement wit...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347506&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Ancient flower fossil from Gujarat amber reveals new clues to evolution of flowering ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347475&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister for Law and Justice Shri Arjun Ram Meghwal addresses the 13th Meeting ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347455&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister shares Sanskrit Subhashitam highlighting truth, righteousness, justice...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347450&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Cabinet approves Minimum Support Price (MSP) for Copra for 2027 Season</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347444&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Cabinet approves one multitracking project covering 03 Districts across the States of...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347436&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Cabinet approves National Policy for Heritage Public-Private Partnerships to transfor...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347432&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Cabinet approves Sagarmala 2.0 with a total outlay of Rs.8,872 crore for the period o...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347434&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Cabinet approves National Policy for Heritage Public-Private Partnerships to transform Indias heritage landscape</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347773&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Social Exclusion To Economic Empowerment</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347742&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Lok Sabha Speaker Calls for Collective Efforts to Bring Healthcare and Dignity to The...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347740&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MY Bharat&#x27;s ‘Viksit Bharat Yuva Samvad - Nari Shakti Edition’ commences in Uttar Prad...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347720&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Day 12 of Kashi Tamil Sangamam 5.0: 6th batch of delegates, comprising women from Tam...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347710&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">‘Watershed Samvad’ Organized in Jaipur; Emphasis Laid on Community Participation and...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347706&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Department of Telecommunications to Celebrate Telecommunications’ Contribution to Ind...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347703&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister of Textiles Shri Giriraj Singh graces Navkalpana – National Designers’...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347694&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Policy for Heritage Public-Private Partnerships</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2347693&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MoSJE Strengthens Safety, Healthcare Protection and Social Security of Sanitation Wor...</a></li>
 </ul>
 
 </details>
