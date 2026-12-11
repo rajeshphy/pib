@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-11T15:32:50.705866+00:00
-summary: "IndiaCzech Republic Joint Statement: IndiaCzech Republic Joint Statement. Sources: [1]"
-run_time_ist: "9:02PM"
+date: 2026-12-11T19:58:08.516913+00:00
+summary: "Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism: Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism. Sourc..."
+run_time_ist: "1:28AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 9:02PM</p>
+  <p class="post-meta">Headline Digest: 1:28AM</p>
 
 <ul class="digest-points">
-  <li><strong>India-Czech Republic Joint Statement:</strong> India-Czech Republic Joint Statement.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348114&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>National Commissions, Finance and Development:</strong> National Commissions, Finance and Development.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348605&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Defence Secretary Shri Rajesh Kumar Singh Graces Finals of All India DAD Quiz Contest...:</strong> Defence Secretary Shri Rajesh Kumar Singh Graces Finals of All India DAD Quiz Contest....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348569&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>CAQM reviews Winter Action Plan implementation in Ghaziabad and Hapur; Calls for Meas...:</strong> CAQM reviews Winter Action Plan implementation in Ghaziabad and Hapur; Calls for Meas....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348556&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>DRI seizes over 22 kg narcotic drugs in two operations in North-East; three persons a...:</strong> DRI seizes over 22 kg narcotic drugs in two operations in North-East; three persons a....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348552&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism:</strong> Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348283&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Major Initiatives, Landmark Events and Institutional Achievements during 2026:</strong> Major Initiatives, Landmark Events and Institutional Achievements during 2026.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348658&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>CSIR-NIScPR Hosts IISF-2026 Curtain Raiser and Outreach Event:</strong> CSIR-NIScPR Hosts IISF-2026 Curtain Raiser and Outreach Event.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348656&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) Scheme:</strong> Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) Scheme.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348655&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRE...:</strong> Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRE....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348645&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "9:02PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348114&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India-Czech Republic Joint Statement</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348605&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Commissions, Finance and Development</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348569&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Defence Secretary Shri Rajesh Kumar Singh Graces Finals of All India DAD Quiz Contest...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348556&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CAQM reviews Winter Action Plan implementation in Ghaziabad and Hapur; Calls for Meas...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348552&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRI seizes over 22 kg narcotic drugs in two operations in North-East; three persons a...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348548&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC, India takes suo motu cognizance of the reported death of two students under sus...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348524&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Indian Army Showcases Soldier-driven Innovations at ‘inno-yoddha 2026-27’</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348522&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Over 150 students participate in creative activities organised at Namo Ghat as part o...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348495&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NIPER Raebareli Holds 11th Annual Convocation in Lucknow; 110 Students Awarded Degree...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348493&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India and Saudi Arabia Hold Bilateral Meeting to Strengthen Cooperation in Haj Manage...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348283&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Dholavira in Gujarat Recognised as Best Tourism Village 2026 by UN Tourism</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348658&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Major Initiatives, Landmark Events and Institutional Achievements during 2026</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348656&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CSIR-NIScPR Hosts IISF-2026 Curtain Raiser and Outreach Event</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348655&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) Scheme</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348645&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Scheme for Residential Education for Students in High Schools in Targeted Areas (SHRE...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348643&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRI seizes nearly 10 kg foreign-origin gold in capsules and gold bars forms in two se...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348644&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRI seizes 4.95 kg 24-carat gold in eight capsules and two additional wax pouches at ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348640&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRI seizes 48 foreign-origin gold bars of 5.6 kg at IGI Airport; two arrested</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348641&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRI seizes 3.5 kg gold in wax form at Mumbai; four arrested</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348636&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme</a></li>
 </ul>
 
 </details>
