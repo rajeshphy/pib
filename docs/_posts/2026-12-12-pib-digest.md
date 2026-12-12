@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-12T10:44:18.763551+00:00
-summary: "Indian Army Showcases Soldierdriven Innovations at ‘innoyoddha 202627’: Indian Army Showcases Soldierdriven Innovations at ‘innoyoddha 202627’. Sources: [1]"
-run_time_ist: "4:14PM"
+date: 2026-12-12T14:58:36.988979+00:00
+summary: "Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK203 assault rifle, handed over to Raksha Mantri: Roar of Aatmanirbhar Bharat: ‘SHER’, first ful..."
+run_time_ist: "8:28PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 4:14PM</p>
+  <p class="post-meta">Headline Digest: 8:28PM</p>
 
 <ul class="digest-points">
-  <li><strong>Indian Army Showcases Soldier-driven Innovations at ‘inno-yoddha 2026-27’:</strong> Indian Army Showcases Soldier-driven Innovations at ‘inno-yoddha 2026-27’.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348524&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>SOILATHON 2026 Organised to Promote Soil Conservation and Sustainable Land Management:</strong> SOILATHON 2026 Organised to Promote Soil Conservation and Sustainable Land Management.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348765&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Union Minister of State for Law and Justice Shri Arjun Ram Meghwal Inaugurates New St...:</strong> Union Minister of State for Law and Justice Shri Arjun Ram Meghwal Inaugurates New St....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348763&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Shri Shivraj Singh Chouhan Announces Major Development Initiatives for the Northeast ...:</strong> Shri Shivraj Singh Chouhan Announces Major Development Initiatives for the Northeast ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348750&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Combined Graduation Parade at Air Force Academy (afa):</strong> Combined Graduation Parade at Air Force Academy (afa).<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348742&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri:</strong> Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348740&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Railway Minister Shri Ashwini Vaishnaw Felicitates Railway Personnel for Exemplary Wo...:</strong> Railway Minister Shri Ashwini Vaishnaw Felicitates Railway Personnel for Exemplary Wo....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348885&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>MoSJE Advances Vision of ‘Bhiksha Vritti Mukt Bharat’ with Focus on Making Delhi Begg...:</strong> MoSJE Advances Vision of ‘Bhiksha Vritti Mukt Bharat’ with Focus on Making Delhi Begg....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348875&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>SAMVAAD: Union Textiles Minister Shri Giriraj Singh and Minister of State Shri Pabitr...:</strong> SAMVAAD: Union Textiles Minister Shri Giriraj Singh and Minister of State Shri Pabitr....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348860&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>On ratification by State Legislatures and after assent of Hon’ble President, the Cons...:</strong> On ratification by State Legislatures and after assent of Hon’ble President, the Cons....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348852&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "4:14PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348524&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Indian Army Showcases Soldier-driven Innovations at ‘inno-yoddha 2026-27’</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348765&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">SOILATHON 2026 Organised to Promote Soil Conservation and Sustainable Land Management</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348763&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister of State for Law and Justice Shri Arjun Ram Meghwal Inaugurates New St...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348750&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Shri Shivraj Singh Chouhan Announces Major Development Initiatives for the Northeast ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348742&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Combined Graduation Parade at Air Force Academy (afa)</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348740&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, han...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348713&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister expresses happiness on Dholavira’s recognition as Best Tourism Village...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348690&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">13th Meeting of the National Committee on Dam Safety (NCDS) held in New Delhi</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348686&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NLMC successfully concludes e-auction of its 12 residential properties in Chennai and...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348685&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348740&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348885&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Railway Minister Shri Ashwini Vaishnaw Felicitates Railway Personnel for Exemplary Wo...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348875&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MoSJE Advances Vision of ‘Bhiksha Vritti Mukt Bharat’ with Focus on Making Delhi Begg...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348860&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">SAMVAAD: Union Textiles Minister Shri Giriraj Singh and Minister of State Shri Pabitr...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348852&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">On ratification by State Legislatures and after assent of Hon’ble President, the Cons...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348848&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Raksha Mantri calls for practising the teachings of Thiruvalluvar in everyday life</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348842&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Tribal Food Festival Begins in Ooty, Nilgiris</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348836&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Shri J.P. Nadda Leads Celebration of Historic Milestone of Uplifting N...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348829&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Financial Challenges To Academic Excellence And Social Empowerment</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348827&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Dr. Jitendra Singh Calls for Collective Effort to Combat India&#x27;s Obesi...</a></li>
 </ul>
 
 </details>
