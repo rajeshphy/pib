@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-14T09:10:09.443070+00:00
-summary: "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal: Update on Explosion at Chinakuri No. 3 Colliery in West Bengal. Sources: [1]"
-run_time_ist: "2:40PM"
+date: 2026-12-14T14:40:57.829220+00:00
+summary: "Press Release of Consumer Price Index on Base 2024=100 for November, 2026: Press Release of Consumer Price Index on Base 2024=100 for November, 2026. Sources..."
+run_time_ist: "8:10PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 2:40PM</p>
+  <p class="post-meta">Headline Digest: 8:10PM</p>
 
 <ul class="digest-points">
-  <li><strong>Update on Explosion at Chinakuri No. 3 Colliery in West Bengal:</strong> Update on Explosion at Chinakuri No. 3 Colliery in West Bengal.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349197&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>NSIC Strengthens MSME competitiveness through input Material Support Scheme:</strong> NSIC Strengthens MSME competitiveness through input Material Support Scheme.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349309&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>NITI Aayog organises the first National Service Sector Conclave in Ahmedabad, in part...:</strong> NITI Aayog organises the first National Service Sector Conclave in Ahmedabad, in part....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349288&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Prime Minister shares Sanskrit Subhashitam invoking the nurturing and sustaining powe...:</strong> Prime Minister shares Sanskrit Subhashitam invoking the nurturing and sustaining powe....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349284&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Prime Minister pays tributes to Sri Guru Teg Bahadur Ji on his Shaheedi Diwas:</strong> Prime Minister pays tributes to Sri Guru Teg Bahadur Ji on his Shaheedi Diwas.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349283&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Press Release of Consumer Price Index on Base 2024=100 for November, 2026:</strong> Press Release of Consumer Price Index on Base 2024=100 for November, 2026.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349348&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Union Health Minister Shri J.P. Nadda Reviews Progress of AIIMS Mangalagiri; Emphasis...:</strong> Union Health Minister Shri J.P. Nadda Reviews Progress of AIIMS Mangalagiri; Emphasis....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349562&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman chairs Pre-B...:</strong> Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman chairs Pre-B....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349542&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Vice President of India Felicitates Winners of the National Energy Conservation Award...:</strong> Vice President of India Felicitates Winners of the National Energy Conservation Award....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349525&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>TRAI Assesses Mobile Network Quality Across Farrukhabad city and connecting routes, K...:</strong> TRAI Assesses Mobile Network Quality Across Farrukhabad city and connecting routes, K....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349520&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "2:40PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349197&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Update on Explosion at Chinakuri No. 3 Colliery in West Bengal</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349309&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NSIC Strengthens MSME competitiveness through input Material Support Scheme</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349288&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NITI Aayog organises the first National Service Sector Conclave in Ahmedabad, in part...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349284&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister shares Sanskrit Subhashitam invoking the nurturing and sustaining powe...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349283&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister pays tributes to Sri Guru Teg Bahadur Ji on his Shaheedi Diwas</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349270&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">IndiGo check-in systems restored after global Microsoft Azure outage</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349238&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Provisional Wholesale Price Index, Output Producer Price Index, and Trial Input Produ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349229&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Direct Recruitment to various posts in Government of India</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349219&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union MoS Dr. Pemmasani Chandra Sekhar Reviews Grassroots Implementation of Flagship ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349203&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NeGD and PDUNASS Conclude Five-Day Digital Capacity Building Programme for Newly Recr...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349348&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Press Release of Consumer Price Index on Base 2024=100 for November, 2026</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349562&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Health Minister Shri J.P. Nadda Reviews Progress of AIIMS Mangalagiri; Emphasis...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349542&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister for Finance and Corporate Affairs Smt. Nirmala Sitharaman chairs Pre-B...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349525&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Vice President of India Felicitates Winners of the National Energy Conservation Award...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349520&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">TRAI Assesses Mobile Network Quality Across Farrukhabad city and connecting routes, K...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349518&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DFS Launches e-DRT 2.0 to Make Debt Recovery Tribunals More Efficient and Transparent</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349504&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Social Exclusion To Self-Reliance</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349489&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Petroleum Minister Chairs High-Level Review Meeting on the Guruvayur Incident</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349486&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC, India’s month-long in-person Winter Internship Programme - 2026 for postgraduat...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349483&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CCRAS Announces Winners of Three National Recognitions under Ayurshodh 2026 at World ...</a></li>
 </ul>
 
 </details>
