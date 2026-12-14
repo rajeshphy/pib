@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-14T05:09:53.669920+00:00
-summary: "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA): India and Canada Successfully Conclude Negotiati..."
-run_time_ist: "10:39AM"
+date: 2026-12-14T09:10:09.443070+00:00
+summary: "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal: Update on Explosion at Chinakuri No. 3 Colliery in West Bengal. Sources: [1]"
+run_time_ist: "2:40PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 10:39AM</p>
+  <p class="post-meta">Headline Digest: 2:40PM</p>
 
 <ul class="digest-points">
-  <li><strong>India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA):</strong> India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA).<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348984&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>NeGD and PDUNASS Conclude Five-Day Digital Capacity Building Programme for Newly Recr...:</strong> NeGD and PDUNASS Conclude Five-Day Digital Capacity Building Programme for Newly Recr....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349203&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Prime Minister meets Chancellor of Germany on the sidelines of G20 Summit, Miami:</strong> Prime Minister meets Chancellor of Germany on the sidelines of G20 Summit, Miami.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349202&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Prime Minister meets Prime Minister of the United Kingdom on the sidelines of the G20...:</strong> Prime Minister meets Prime Minister of the United Kingdom on the sidelines of the G20....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349201&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Update on Explosion at Chinakuri No. 3 Colliery in West Bengal:</strong> Update on Explosion at Chinakuri No. 3 Colliery in West Bengal.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349197&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Update on Explosion at Chinakuri No. 3 Colliery in West Bengal:</strong> Update on Explosion at Chinakuri No. 3 Colliery in West Bengal.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349197&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>NSIC Strengthens MSME competitiveness through input Material Support Scheme:</strong> NSIC Strengthens MSME competitiveness through input Material Support Scheme.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349309&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>NITI Aayog organises the first National Service Sector Conclave in Ahmedabad, in part...:</strong> NITI Aayog organises the first National Service Sector Conclave in Ahmedabad, in part....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349288&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Prime Minister shares Sanskrit Subhashitam invoking the nurturing and sustaining powe...:</strong> Prime Minister shares Sanskrit Subhashitam invoking the nurturing and sustaining powe....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349284&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Prime Minister pays tributes to Sri Guru Teg Bahadur Ji on his Shaheedi Diwas:</strong> Prime Minister pays tributes to Sri Guru Teg Bahadur Ji on his Shaheedi Diwas.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349283&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "10:39AM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2348984&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349203&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NeGD and PDUNASS Conclude Five-Day Digital Capacity Building Programme for Newly Recr...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349202&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister meets Chancellor of Germany on the sidelines of G20 Summit, Miami</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349201&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister meets Prime Minister of the United Kingdom on the sidelines of the G20...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349197&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Update on Explosion at Chinakuri No. 3 Colliery in West Bengal</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349179&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Zoological Park organises 25th Sunday Bird Walk and Veterinary Students’ Out...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349177&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Tribal Food and Nutrition Security in Focus as National Tribal Food Festival Conclude...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349176&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Chrysanthemum and Coleus Show-cum-floritech Conclave 2026 at Csir-nbri Showcases Scie...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349174&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India-Canada CEPA: Anchoring a Stronger Economic Partnership</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349169&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister greets citizens on the fifth anniversary of inauguration of Shri Kashi...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349309&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NSIC Strengthens MSME competitiveness through input Material Support Scheme</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349288&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NITI Aayog organises the first National Service Sector Conclave in Ahmedabad, in part...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349284&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister shares Sanskrit Subhashitam invoking the nurturing and sustaining powe...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349283&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister pays tributes to Sri Guru Teg Bahadur Ji on his Shaheedi Diwas</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349270&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">IndiGo check-in systems restored after global Microsoft Azure outage</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349238&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Provisional Wholesale Price Index, Output Producer Price Index, and Trial Input Produ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349229&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Direct Recruitment to various posts in Government of India</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349219&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union MoS Dr. Pemmasani Chandra Sekhar Reviews Grassroots Implementation of Flagship ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349203&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NeGD and PDUNASS Conclude Five-Day Digital Capacity Building Programme for Newly Recr...</a></li>
 </ul>
 
 </details>
