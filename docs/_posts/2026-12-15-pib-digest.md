@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-15T15:06:28.773376+00:00
+date: 2026-12-15T19:44:20.650999+00:00
 summary: "India–United States Interim Bilateral Trade Agreement: India–United States Interim Bilateral Trade Agreement. Sources: [1]"
-run_time_ist: "8:36PM"
+run_time_ist: "1:14AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 8:36PM</p>
+  <p class="post-meta">Headline Digest: 1:14AM</p>
 
 <ul class="digest-points">
   <li><strong>India–United States Interim Bilateral Trade Agreement:</strong> India–United States Interim Bilateral Trade Agreement.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349658&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Union Minister Sarbananda Sonowal Inaugurates Modern Sea Port Terminal at Swaraj Dwee...:</strong> Union Minister Sarbananda Sonowal Inaugurates Modern Sea Port Terminal at Swaraj Dwee....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350040&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Indian Railways Arranges 22 Special Train Trips Across Key Routes to Facilitate Passe...:</strong> Indian Railways Arranges 22 Special Train Trips Across Key Routes to Facilitate Passe....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350023&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>IMD and Climate Trends hold media workshop on El Niño and India&#x27;s weather risks:</strong> IMD and Climate Trends hold media workshop on El Niño and India&#x27;s weather risks.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350014&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Union Health Minister Shri Jagat Prakash Nadda Reviews Progress of AIIMS New Delhi; I...:</strong> Union Health Minister Shri Jagat Prakash Nadda Reviews Progress of AIIMS New Delhi; I....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350013&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Prime Minister&#x27;s remarks at the G20 Summit: Session 2 &quot;Energy Abundance&quot;:</strong> Prime Minister&#x27;s remarks at the G20 Summit: Session 2 &quot;Energy Abundance&quot;.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350134&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>CAQM stresses stronger Accountability from Municipal Corporations &amp; ULBs of Faridabad...:</strong> CAQM stresses stronger Accountability from Municipal Corporations &amp; ULBs of Faridabad....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350133&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Joint Statement: ACITI Trilateral Meeting at Leaders&#x27; Level:</strong> Joint Statement: ACITI Trilateral Meeting at Leaders&#x27; Level.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350129&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>India Hosts First ACITI Leaders’ Summit in Miami:</strong> India Hosts First ACITI Leaders’ Summit in Miami.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350125&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -28,15 +28,15 @@ run_time_ist: "8:36PM"
 
 <ul class="source-list">
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349658&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India–United States Interim Bilateral Trade Agreement</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350134&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister&#x27;s remarks at the G20 Summit: Session 2 &quot;Energy Abundance&quot;</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350133&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CAQM stresses stronger Accountability from Municipal Corporations &amp; ULBs of Faridabad...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350129&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Joint Statement: ACITI Trilateral Meeting at Leaders&#x27; Level</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350125&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India Hosts First ACITI Leaders’ Summit in Miami</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350043&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Symposium on NAKSHA 2026 to Focus on Implementation Progress and Expansion t...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350040&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Sarbananda Sonowal Inaugurates Modern Sea Port Terminal at Swaraj Dwee...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350023&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Indian Railways Arranges 22 Special Train Trips Across Key Routes to Facilitate Passe...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350014&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">IMD and Climate Trends hold media workshop on El Niño and India&#x27;s weather risks</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350013&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Health Minister Shri Jagat Prakash Nadda Reviews Progress of AIIMS New Delhi; I...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350011&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India-United States Interim Bilateral Trade Agreement</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349996&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Jammu and Kashmir Agriculture Minister meets Union Agriculture Minister Shri Shivraj ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349982&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">President of India to Visit Tamil Nadu, Puducherry and Telangana from December 16 to ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349977&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Shri C. R. Patil celebrates India’s historic achievement of lifting ne...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349973&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Assam Rifles lifts the overall trophy as best team in the 31st NHRC Annual Debate Com...</a></li>
 </ul>
 
 </details>
