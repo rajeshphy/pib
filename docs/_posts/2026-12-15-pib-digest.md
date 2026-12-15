@@ -1,17 +1,17 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-15T19:44:20.650999+00:00
-summary: "India–United States Interim Bilateral Trade Agreement: India–United States Interim Bilateral Trade Agreement. Sources: [1]"
-run_time_ist: "1:14AM"
+date: 2026-12-15T23:38:58.770834+00:00
+summary: "Central Team to visit Siang and Upper Siang districts of Arunachal Pradesh for Stakeholder Consultations on Proposed Mul...: Central Team to visit Siang and..."
+run_time_ist: "5:08AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 1:14AM</p>
+  <p class="post-meta">Headline Digest: 5:08AM</p>
 
 <ul class="digest-points">
-  <li><strong>India–United States Interim Bilateral Trade Agreement:</strong> India–United States Interim Bilateral Trade Agreement.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349658&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Central Team to visit Siang and Upper Siang districts of Arunachal Pradesh for Stakeholder Consultations on Proposed Mul...:</strong> Central Team to visit Siang and Upper Siang districts of Arunachal Pradesh for Stakeholder Consultations on Proposed Mul....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349742&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
   <li><strong>Prime Minister&#x27;s remarks at the G20 Summit: Session 2 &quot;Energy Abundance&quot;:</strong> Prime Minister&#x27;s remarks at the G20 Summit: Session 2 &quot;Energy Abundance&quot;.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350134&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
   <li><strong>CAQM stresses stronger Accountability from Municipal Corporations &amp; ULBs of Faridabad...:</strong> CAQM stresses stronger Accountability from Municipal Corporations &amp; ULBs of Faridabad....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350133&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
   <li><strong>Joint Statement: ACITI Trilateral Meeting at Leaders&#x27; Level:</strong> Joint Statement: ACITI Trilateral Meeting at Leaders&#x27; Level.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350129&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
@@ -27,7 +27,7 @@ run_time_ist: "1:14AM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349658&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India–United States Interim Bilateral Trade Agreement</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349742&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Central Team to visit Siang and Upper Siang districts of Arunachal Pradesh for Stakeholder Consultations on Proposed Mul...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350134&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister&#x27;s remarks at the G20 Summit: Session 2 &quot;Energy Abundance&quot;</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350133&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CAQM stresses stronger Accountability from Municipal Corporations &amp; ULBs of Faridabad...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350129&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Joint Statement: ACITI Trilateral Meeting at Leaders&#x27; Level</a></li>
