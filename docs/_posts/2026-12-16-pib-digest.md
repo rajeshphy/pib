@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-16T11:51:16.217474+00:00
-summary: "President of India to Visit Tamil Nadu, Puducherry and Telangana from December 16 to 24: President of India to Visit Tamil Nadu, Puducherry and Telangana fro..."
-run_time_ist: "5:21PM"
+date: 2026-12-16T14:44:08.839309+00:00
+summary: "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami: Prime Minister participates in Plenary Sessions on Day 2 of the..."
+run_time_ist: "8:14PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 5:21PM</p>
+  <p class="post-meta">Headline Digest: 8:14PM</p>
 
 <ul class="digest-points">
-  <li><strong>President of India to Visit Tamil Nadu, Puducherry and Telangana from December 16 to 24:</strong> President of India to Visit Tamil Nadu, Puducherry and Telangana from December 16 to 24.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349982&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Shri Dilip Kumar, Secretary, Department of Land Resources, underscores transition fro...:</strong> Shri Dilip Kumar, Secretary, Department of Land Resources, underscores transition fro....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350404&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Dr. Jitendra Singh Calls on Builders, Infrastructure Developers and Mapping Companies...:</strong> Dr. Jitendra Singh Calls on Builders, Infrastructure Developers and Mapping Companies....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350398&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Keel Laying of Next Generation Offshore Patrol Vessel, Yard 1284 (sarvatra):</strong> Keel Laying of Next Generation Offshore Patrol Vessel, Yard 1284 (sarvatra).<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350396&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Sale and transfer of used vehicles through authorised dealers to become more transpar...:</strong> Sale and transfer of used vehicles through authorised dealers to become more transpar....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350384&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami:</strong> Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350136&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>NITI Aayog Launches Report on “The Role and Future of Dredging in Maritime Infrastruc...:</strong> NITI Aayog Launches Report on “The Role and Future of Dredging in Maritime Infrastruc....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350559&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Sashakt Udyam, Samriddh Bharat: Celebrating India&#x27;s Historic Achievement of Lifting 5...:</strong> Sashakt Udyam, Samriddh Bharat: Celebrating India&#x27;s Historic Achievement of Lifting 5....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350556&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Indian Air Force Extends Operational Reach to the Highest Frontiers:</strong> Indian Air Force Extends Operational Reach to the Highest Frontiers.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350543&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Year-End Review 2026: Major Achievements and Milestones of the Department of Sports:</strong> Year-End Review 2026: Major Achievements and Milestones of the Department of Sports.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350528&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "5:21PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2349982&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">President of India to Visit Tamil Nadu, Puducherry and Telangana from December 16 to 24</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350404&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Shri Dilip Kumar, Secretary, Department of Land Resources, underscores transition fro...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350398&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Dr. Jitendra Singh Calls on Builders, Infrastructure Developers and Mapping Companies...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350396&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Keel Laying of Next Generation Offshore Patrol Vessel, Yard 1284 (sarvatra)</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350384&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Sale and transfer of used vehicles through authorised dealers to become more transpar...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350380&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Year End review of Department of Pharmaceuticals for the year 2026</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350353&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC, India takes suo motu cognizance of the reported gang rape of a Dalit woman pati...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350349&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC, India takes suo motu cognizance of the reported deaths of 43 people after consu...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350350&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Biennial Election to the Uttar Pradesh Legislative Council by the members of Legislat...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350327&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India Presents ‘Farm to Pharma, Farmer to Globe’ Vision for Herbal Medicine Quality a...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350136&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350559&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NITI Aayog Launches Report on “The Role and Future of Dredging in Maritime Infrastruc...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350556&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Sashakt Udyam, Samriddh Bharat: Celebrating India&#x27;s Historic Achievement of Lifting 5...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350543&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Indian Air Force Extends Operational Reach to the Highest Frontiers</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350528&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Year-End Review 2026: Major Achievements and Milestones of the Department of Sports</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350526&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India-United States Interim Bilateral Trade Agreement</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350495&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Commission for Scheduled Castes Organises Nationwide Constitution Quiz and E...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350493&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Vice-President graces Indian Chamber of Commerce Foundation Day celebrations; release...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350489&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Data Users’ Conference on National Household Travel Survey and Domestic Tourism Expen...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350479&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">General Elections to Legislative Assemblies 2027: ECI Reviews Poll Preparedness for t...</a></li>
 </ul>
 
 </details>
