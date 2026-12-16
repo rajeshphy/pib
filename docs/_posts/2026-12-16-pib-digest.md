@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-16T19:04:07.377266+00:00
+date: 2026-12-16T22:14:58.184350+00:00
 summary: "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami: Prime Minister participates in Plenary Sessions on Day 2 of the..."
-run_time_ist: "12:34AM"
+run_time_ist: "3:44AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 12:34AM</p>
+  <p class="post-meta">Headline Digest: 3:44AM</p>
 
 <ul class="digest-points">
   <li><strong>Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami:</strong> Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350136&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
