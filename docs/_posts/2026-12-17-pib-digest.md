@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-17T19:09:20.189963+00:00
+date: 2026-12-17T23:53:04.806365+00:00
 summary: "Joint Press Release following the IndiaEU Leaders Meeting: Joint Press Release following the IndiaEU Leaders Meeting. Sources: [1]"
-run_time_ist: "12:39AM"
+run_time_ist: "5:23AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 12:39AM</p>
+  <p class="post-meta">Headline Digest: 5:23AM</p>
 
 <ul class="digest-points">
   <li><strong>Joint Press Release following the India-EU Leaders Meeting:</strong> Joint Press Release following the India-EU Leaders Meeting.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350736&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
