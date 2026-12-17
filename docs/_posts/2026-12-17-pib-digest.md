@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-17T10:19:30.748532+00:00
+date: 2026-12-17T15:17:29.134205+00:00
 summary: "Joint Press Release following the IndiaEU Leaders Meeting: Joint Press Release following the IndiaEU Leaders Meeting. Sources: [1]"
-run_time_ist: "3:49PM"
+run_time_ist: "8:47PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 3:49PM</p>
+  <p class="post-meta">Headline Digest: 8:47PM</p>
 
 <ul class="digest-points">
   <li><strong>Joint Press Release following the India-EU Leaders Meeting:</strong> Joint Press Release following the India-EU Leaders Meeting.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350736&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Vice-President graces 13th Convocation of Hemvati Nandan Bahuguna Garhwal University;...:</strong> Vice-President graces 13th Convocation of Hemvati Nandan Bahuguna Garhwal University;....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350932&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>President of India Graces the Inaugural Ceremony of 73rd Annual Arts Festival 2026 Co...:</strong> President of India Graces the Inaugural Ceremony of 73rd Annual Arts Festival 2026 Co....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350930&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>MSDE Launches B.E.T.I. National Campaign to Promote Skilling, Employment and Entrepre...:</strong> MSDE Launches B.E.T.I. National Campaign to Promote Skilling, Employment and Entrepre....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350922&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Central Industrial Security Force (CISF) makes largest-ever single Coal seizure; Reco...:</strong> Central Industrial Security Force (CISF) makes largest-ever single Coal seizure; Reco....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350914&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Engineering Services Examination, 2026:</strong> Engineering Services Examination, 2026.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351142&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Shri Shivraj Singh Chouhan Emphasises Greater Centre-State Coordination to Strengthen...:</strong> Shri Shivraj Singh Chouhan Emphasises Greater Centre-State Coordination to Strengthen....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351139&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Union Minister of Jal Shakti Shri C. R. Paatil chairs Virtual Conference with States ...:</strong> Union Minister of Jal Shakti Shri C. R. Paatil chairs Virtual Conference with States ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351133&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Union Minister of Textiles Shri Giriraj Singh inaugurates first meeting of Coordinati...:</strong> Union Minister of Textiles Shri Giriraj Singh inaugurates first meeting of Coordinati....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351131&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -28,14 +28,15 @@ run_time_ist: "3:49PM"
 
 <ul class="source-list">
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350736&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Joint Press Release following the India-EU Leaders Meeting</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350932&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Vice-President graces 13th Convocation of Hemvati Nandan Bahuguna Garhwal University;...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350930&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">President of India Graces the Inaugural Ceremony of 73rd Annual Arts Festival 2026 Co...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350922&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MSDE Launches B.E.T.I. National Campaign to Promote Skilling, Employment and Entrepre...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350914&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Central Industrial Security Force (CISF) makes largest-ever single Coal seizure; Reco...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350901&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Technical Cyber Security Drill “Cyber NidhiNetra-2026”</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350872&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Raksha Rajya Mantri to Grace the Raising Ceremony of Independent NCC Directorate in R...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350783&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">BHASHINI Showcases India’s Sovereign Language AI Stack at Korea-India AI Dialogue 202...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350784&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MY Bharat-NSS mobilises over 70,000 youth in Week 13 of ‘Nasha Mukt Yuva for Viksit B...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351142&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Engineering Services Examination, 2026</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351139&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Shri Shivraj Singh Chouhan Emphasises Greater Centre-State Coordination to Strengthen...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351133&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister of Jal Shakti Shri C. R. Paatil chairs Virtual Conference with States ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351131&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister of Textiles Shri Giriraj Singh inaugurates first meeting of Coordinati...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351129&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India&#x27;s Youth Olympic Medallists felicitated by Dr. Mansukh Mandaviya After Historic ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351120&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Regional Workshop under DISHA 2.0 Scheme held at National Law University, Jodhpur</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351117&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PM Modi’s Vision of ‘Train to Kashmir’ defines unification of hearts, says Dr. Jitend...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351116&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Science &amp; Technology Initiatives made Immense Contribution to Lifting 50 Crore Indian...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351092&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Year- End Review 2026: Department of Land Resources</a></li>
 </ul>
 
 </details>
