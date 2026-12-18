@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-18T19:05:37.089437+00:00
+date: 2026-12-18T23:54:14.830844+00:00
 summary: "PM speaks with Prime Minister of Israel: PM speaks with Prime Minister of Israel. Sources: [1]"
-run_time_ist: "12:35AM"
+run_time_ist: "5:24AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 12:35AM</p>
+  <p class="post-meta">Headline Digest: 5:24AM</p>
 
 <ul class="digest-points">
   <li><strong>PM speaks with Prime Minister of Israel:</strong> PM speaks with Prime Minister of Israel.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351549&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
