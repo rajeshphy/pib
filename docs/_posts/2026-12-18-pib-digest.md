@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-18T09:57:04.633012+00:00
-summary: "VicePresident inaugurates India Women Trade Fair 2026; graces Rani Durgavati Adivasi...: VicePresident inaugurates India Women Trade Fair 2026; graces Rani D..."
-run_time_ist: "3:27PM"
+date: 2026-12-18T15:14:48.171558+00:00
+summary: "PM speaks with Prime Minister of Israel: PM speaks with Prime Minister of Israel. Sources: [1]"
+run_time_ist: "8:44PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 3:27PM</p>
+  <p class="post-meta">Headline Digest: 8:44PM</p>
 
 <ul class="digest-points">
-  <li><strong>Vice-President inaugurates India Women Trade Fair 2026; graces Rani Durgavati Adivasi...:</strong> Vice-President inaugurates India Women Trade Fair 2026; graces Rani Durgavati Adivasi....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351350&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>MSDE, Government of Haryana and Jindal Naveen Avsar Limited Sign Shareholders’ Agreem...:</strong> MSDE, Government of Haryana and Jindal Naveen Avsar Limited Sign Shareholders’ Agreem....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351346&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>India Optel Limited Upgraded from Schedule ‘B’ to Schedule ‘A’ Category of CPSE:</strong> India Optel Limited Upgraded from Schedule ‘B’ to Schedule ‘A’ Category of CPSE.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351324&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Indian Navy and United States Navy Sign Memorandum of Arrangement on Mutual Submarine...:</strong> Indian Navy and United States Navy Sign Memorandum of Arrangement on Mutual Submarine....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351320&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Guj...:</strong> PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Guj....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351317&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>PM speaks with Prime Minister of Israel:</strong> PM speaks with Prime Minister of Israel.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351549&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>India Must Move from &#x27;pharmacy of the World&#x27; to Global Pharma Powerhouse By 2047 With...:</strong> India Must Move from &#x27;pharmacy of the World&#x27; to Global Pharma Powerhouse By 2047 With....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351668&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Nationwide ‘Nasha Mukt Bharat Quiz’ Records Approximately 24,000 Participants; MoSJE ...:</strong> Nationwide ‘Nasha Mukt Bharat Quiz’ Records Approximately 24,000 Participants; MoSJE ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351650&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>From Small Business to Financial Self-Reliance:</strong> From Small Business to Financial Self-Reliance.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351641&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Vice-President Interacts with Students of IIT Madras at Uprashtrapati Bhavan:</strong> Vice-President Interacts with Students of IIT Madras at Uprashtrapati Bhavan.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351626&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "3:27PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351350&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Vice-President inaugurates India Women Trade Fair 2026; graces Rani Durgavati Adivasi...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351346&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MSDE, Government of Haryana and Jindal Naveen Avsar Limited Sign Shareholders’ Agreem...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351324&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India Optel Limited Upgraded from Schedule ‘B’ to Schedule ‘A’ Category of CPSE</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351320&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Indian Navy and United States Navy Sign Memorandum of Arrangement on Mutual Submarine...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351317&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PM-SETU Approves ₹200 Crore Investment Plan for Bharuch–Ankleshwar ITI Cluster in Guj...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351314&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Indian agencies secure deportation of two fugitives Jahnvi Malik and Kunal Mahajan fr...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351272&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister shares an article by Union Minister Shri Piyush Goyal highlighting how...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351265&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRI seizes over 16 kg of amphetamine in Indore; two drug traffickers arrested</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351264&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRI seizes over 6 kg foreign-origin gold worth Rs. 7.77 crore in Maharashtra; two gol...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351253&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">ICAR- achieves another Genomic Milestone</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351549&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PM speaks with Prime Minister of Israel</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351668&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India Must Move from &#x27;pharmacy of the World&#x27; to Global Pharma Powerhouse By 2047 With...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351650&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Nationwide ‘Nasha Mukt Bharat Quiz’ Records Approximately 24,000 Participants; MoSJE ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351641&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Small Business to Financial Self-Reliance</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351626&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Vice-President Interacts with Students of IIT Madras at Uprashtrapati Bhavan</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351624&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">IWAI and Jammu &amp; Kashmir Government Review Progress of River Cruise Tourism and Srina...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351622&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NCC establishes Independent Directorate in Jharkhand</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351620&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351595&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC, India concludes its two-day Karnataka Open Hearing and Camp Sitting in Bengalur...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351593&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Employment News Launches New Website, Marks 50 Years of Connecting Youth with Governm...</a></li>
 </ul>
 
 </details>
