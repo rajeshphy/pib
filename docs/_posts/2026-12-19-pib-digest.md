@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-19T18:38:29.699887+00:00
+date: 2026-12-19T23:32:03.880422+00:00
 summary: "Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Sem...: Designed in India, Owned by Indi..."
-run_time_ist: "12:08AM"
+run_time_ist: "5:02AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 12:08AM</p>
+  <p class="post-meta">Headline Digest: 5:02AM</p>
 
 <ul class="digest-points">
   <li><strong>Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Sem...:</strong> Designed in India, Owned by India, Built for the World: Union Minister Ashwini Vaishnaw Launches Design Pillar under Sem....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351749&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
