@@ -1,20 +1,19 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-21T18:07:18.676088+00:00
+date: 2026-12-21T22:08:56.988652+00:00
 summary: "MoSJE Strengthens Nationwide Efforts Towards a DrugFree India through National Actio...: MoSJE Strengthens Nationwide Efforts Towards a DrugFree India throug..."
-run_time_ist: "11:37PM"
+run_time_ist: "3:38AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 11:37PM</p>
+  <p class="post-meta">Headline Digest: 3:38AM</p>
 
 <ul class="digest-points">
   <li><strong>MoSJE Strengthens Nationwide Efforts Towards a Drug-Free India through National Actio...:</strong> MoSJE Strengthens Nationwide Efforts Towards a Drug-Free India through National Actio....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352675&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
   <li><strong>Raksha Mantri holds bilateral talks with his Egyptian counterpart to further bolster ...:</strong> Raksha Mantri holds bilateral talks with his Egyptian counterpart to further bolster ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352669&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
   <li><strong>PRESIDENT OF INDIA inaugurates the third edition of Udyan Utsav 2027 at Rashtrapati N...:</strong> PRESIDENT OF INDIA inaugurates the third edition of Udyan Utsav 2027 at Rashtrapati N....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352667&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>From Financial Uncertainty to a Secure Future:</strong> From Financial Uncertainty to a Secure Future.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352652&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -29,7 +28,6 @@ run_time_ist: "11:37PM"
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352675&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MoSJE Strengthens Nationwide Efforts Towards a Drug-Free India through National Actio...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352669&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Raksha Mantri holds bilateral talks with his Egyptian counterpart to further bolster ...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352667&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PRESIDENT OF INDIA inaugurates the third edition of Udyan Utsav 2027 at Rashtrapati N...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352652&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Financial Uncertainty to a Secure Future</a></li>
 </ul>
 
 </details>
