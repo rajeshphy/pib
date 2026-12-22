@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-22T06:55:05.070744+00:00
-summary: "PM to visit Varanasi on 22 December: PM to visit Varanasi on 22 December. Sources: [1]"
-run_time_ist: "12:25PM"
+date: 2026-12-22T10:38:29.469033+00:00
+summary: "ICG commissions GSL’s newgeneration Fast Patrol Vessel ‘Aparajit’: ICG commissions GSL’s newgeneration Fast Patrol Vessel ‘Aparajit’. Sources: [1]"
+run_time_ist: "4:08PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 12:25PM</p>
+  <p class="post-meta">Headline Digest: 4:08PM</p>
 
 <ul class="digest-points">
-  <li><strong>PM to visit Varanasi on 22 December:</strong> PM to visit Varanasi on 22 December.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352319&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>NHRC Full Commission sets aside its Single Member Bench order on children’s participa...:</strong> NHRC Full Commission sets aside its Single Member Bench order on children’s participa....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352869&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Industrial Infrastructure: Building the Foundations of Manufacturing Growth:</strong> Industrial Infrastructure: Building the Foundations of Manufacturing Growth.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352858&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>AMRUT2.0: Tap connections increased from 244.64 lakh to 281.24 lakh; sewerage/septage...:</strong> AMRUT2.0: Tap connections increased from 244.64 lakh to 281.24 lakh; sewerage/septage....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352859&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Year-End Review 2026: Major Achievements and Milestones of the Department of Youth Af...:</strong> Year-End Review 2026: Major Achievements and Milestones of the Department of Youth Af....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352855&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>ICG commissions GSL’s new-generation Fast Patrol Vessel ‘Aparajit’:</strong> ICG commissions GSL’s new-generation Fast Patrol Vessel ‘Aparajit’.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352412&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Text of PM&#x27;s speech at Nari Samman Karyakram in Varanasi:</strong> Text of PM&#x27;s speech at Nari Samman Karyakram in Varanasi.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353057&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>From Financial Constraints to Academic Aspirations:</strong> From Financial Constraints to Academic Aspirations.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353048&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>BioPharma SHAKTI Under Policy Formulation; ₹5,000 Crore PRIP Scheme to Strengthen Pha...:</strong> BioPharma SHAKTI Under Policy Formulation; ₹5,000 Crore PRIP Scheme to Strengthen Pha....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353046&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>EFC Recommends Strengthening of Seven Existing NIPERs; Does Not Support Proposal for ...:</strong> EFC Recommends Strengthening of Seven Existing NIPERs; Does Not Support Proposal for ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353045&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,14 +27,16 @@ run_time_ist: "12:25PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352319&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PM to visit Varanasi on 22 December</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352869&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC Full Commission sets aside its Single Member Bench order on children’s participa...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352858&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Industrial Infrastructure: Building the Foundations of Manufacturing Growth</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352859&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">AMRUT2.0: Tap connections increased from 244.64 lakh to 281.24 lakh; sewerage/septage...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352855&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Year-End Review 2026: Major Achievements and Milestones of the Department of Youth Af...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352851&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Ladakh to the Oscars: WAVES Bazaar Connects Indian Filmmaking Talent to the Glob...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352837&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Department of Rural Development organises National Workshop on Leveraging AI in Rural...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352823&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister shares a Sanskrit Subhashitam highlighting selfless service, humility,...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352412&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">ICG commissions GSL’s new-generation Fast Patrol Vessel ‘Aparajit’</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353057&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Text of PM&#x27;s speech at Nari Samman Karyakram in Varanasi</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353048&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Financial Constraints to Academic Aspirations</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353046&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">BioPharma SHAKTI Under Policy Formulation; ₹5,000 Crore PRIP Scheme to Strengthen Pha...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353045&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">EFC Recommends Strengthening of Seven Existing NIPERs; Does Not Support Proposal for ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353042&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">WHO-GMP Compliance, 100% Batch Testing and Accredited Laboratories Ensure Quality of ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353043&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NPPA Permits Increase in Ceiling Prices of Carboplatin and Cisplatin Injections to En...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353040&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Scheme...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353036&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Rastriya Vayoshri Scheme and Deendayal Disabled Rehabilitation Scheme</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353021&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Update on Ayushman Arogya Mandirs (AAMs)</a></li>
 </ul>
 
 </details>
