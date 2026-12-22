@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-22T10:38:29.469033+00:00
-summary: "ICG commissions GSL’s newgeneration Fast Patrol Vessel ‘Aparajit’: ICG commissions GSL’s newgeneration Fast Patrol Vessel ‘Aparajit’. Sources: [1]"
-run_time_ist: "4:08PM"
+date: 2026-12-22T16:04:10.476225+00:00
+summary: "Aatmanirbhar Bharat: MoD inks Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for Indian Navy: Aatmanirbhar Bharat: MoD inks Rs 440..."
+run_time_ist: "9:34PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 4:08PM</p>
+  <p class="post-meta">Headline Digest: 9:34PM</p>
 
 <ul class="digest-points">
-  <li><strong>ICG commissions GSL’s new-generation Fast Patrol Vessel ‘Aparajit’:</strong> ICG commissions GSL’s new-generation Fast Patrol Vessel ‘Aparajit’.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352412&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Text of PM&#x27;s speech at Nari Samman Karyakram in Varanasi:</strong> Text of PM&#x27;s speech at Nari Samman Karyakram in Varanasi.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353057&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>From Financial Constraints to Academic Aspirations:</strong> From Financial Constraints to Academic Aspirations.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353048&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>BioPharma SHAKTI Under Policy Formulation; ₹5,000 Crore PRIP Scheme to Strengthen Pha...:</strong> BioPharma SHAKTI Under Policy Formulation; ₹5,000 Crore PRIP Scheme to Strengthen Pha....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353046&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>EFC Recommends Strengthening of Seven Existing NIPERs; Does Not Support Proposal for ...:</strong> EFC Recommends Strengthening of Seven Existing NIPERs; Does Not Support Proposal for ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353045&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Aatmanirbhar Bharat: MoD inks Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for Indian Navy:</strong> Aatmanirbhar Bharat: MoD inks Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for Indian Navy.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353124&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>President of India Graces the Closing Ceremony of Khelo India Youth Games:</strong> President of India Graces the Closing Ceremony of Khelo India Youth Games.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353451&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Kochi Forum Highlights Investment Opportunities and Implementation Pathways under PLI...:</strong> Kochi Forum Highlights Investment Opportunities and Implementation Pathways under PLI....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353433&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Seven-City CEO Roundtable Series Explores India&#x27;s Medical Device Manufacturing Potent...:</strong> Seven-City CEO Roundtable Series Explores India&#x27;s Medical Device Manufacturing Potent....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353432&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Scheme to Encourage Steel Industries:</strong> Scheme to Encourage Steel Industries.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353426&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "4:08PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352412&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">ICG commissions GSL’s new-generation Fast Patrol Vessel ‘Aparajit’</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353057&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Text of PM&#x27;s speech at Nari Samman Karyakram in Varanasi</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353048&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">From Financial Constraints to Academic Aspirations</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353046&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">BioPharma SHAKTI Under Policy Formulation; ₹5,000 Crore PRIP Scheme to Strengthen Pha...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353045&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">EFC Recommends Strengthening of Seven Existing NIPERs; Does Not Support Proposal for ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353042&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">WHO-GMP Compliance, 100% Batch Testing and Accredited Laboratories Ensure Quality of ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353043&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NPPA Permits Increase in Ceiling Prices of Carboplatin and Cisplatin Injections to En...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353040&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Government Boosts Pharmaceutical and Medical Devices Manufacturing Through PLI Scheme...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353036&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Rastriya Vayoshri Scheme and Deendayal Disabled Rehabilitation Scheme</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353021&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Update on Ayushman Arogya Mandirs (AAMs)</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353124&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Aatmanirbhar Bharat: MoD inks Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for Indian Navy</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353451&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">President of India Graces the Closing Ceremony of Khelo India Youth Games</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353433&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Kochi Forum Highlights Investment Opportunities and Implementation Pathways under PLI...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353432&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Seven-City CEO Roundtable Series Explores India&#x27;s Medical Device Manufacturing Potent...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353426&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Scheme to Encourage Steel Industries</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353423&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Transfer of Land from Bhilai Steel Plant</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353415&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MoSJE Strengthens Educational Empowerment of Scheduled Caste Students through SHRESHT...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353371&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353345&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MoSJE Reinforces Educational Empowerment of Scheduled Caste Students through Post-Mat...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353336&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Sports Board invites public comments on ‘Draft Recognition and Renewal of Na...</a></li>
 </ul>
 
 </details>
