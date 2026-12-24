@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-24T10:48:39.521057+00:00
-summary: "DRI busts international smuggling syndicate at Kolkata Airport; seizes 3 kg gold, 110 iPhones 40 drones, and sundry item...: DRI busts international smugglin..."
-run_time_ist: "4:18PM"
+date: 2026-12-24T15:51:23.870360+00:00
+summary: "Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model...: Cabinet approves two new railway..."
+run_time_ist: "9:21PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 4:18PM</p>
+  <p class="post-meta">Headline Digest: 9:21PM</p>
 
 <ul class="digest-points">
-  <li><strong>DRI busts international smuggling syndicate at Kolkata Airport; seizes 3 kg gold, 110 iPhones 40 drones, and sundry item...:</strong> DRI busts international smuggling syndicate at Kolkata Airport; seizes 3 kg gold, 110 iPhones 40 drones, and sundry item....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353914&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>India Post Payments Bank Crosses the ₹2 Lakh Crore Milestone in Direct Benefit Transf...:</strong> India Post Payments Bank Crosses the ₹2 Lakh Crore Milestone in Direct Benefit Transf....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354658&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>AIIA-iCAINE Partners with Kerala Startup Mission to Boost Ayurveda Startups:</strong> AIIA-iCAINE Partners with Kerala Startup Mission to Boost Ayurveda Startups.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354656&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>AYUSHEXCIL and NatureFit HealthTech Sign MoU to Take Ayush Products and Services to G...:</strong> AYUSHEXCIL and NatureFit HealthTech Sign MoU to Take Ayush Products and Services to G....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354633&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Press Release on 416th to 423rd Reports of the Department-related Parliamentary Stand...:</strong> Press Release on 416th to 423rd Reports of the Department-related Parliamentary Stand....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354629&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model...:</strong> Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354574&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Union Minister of State for Petroleum and Natural Gas, Shri Suresh Gopi, chairs first...:</strong> Union Minister of State for Petroleum and Natural Gas, Shri Suresh Gopi, chairs first....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354982&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>The NHRC, India’s Full Commission Jury selects six award-winning films out of 328 ent...:</strong> The NHRC, India’s Full Commission Jury selects six award-winning films out of 328 ent....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354969&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Highlights of Telecom Subscription Data at the end of November 2026:</strong> Highlights of Telecom Subscription Data at the end of November 2026.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354961&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>CAQM Sub-Committee on Safeguarding and Enforcement comprehensively reviews action aga...:</strong> CAQM Sub-Committee on Safeguarding and Enforcement comprehensively reviews action aga....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354960&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "4:18PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2353914&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRI busts international smuggling syndicate at Kolkata Airport; seizes 3 kg gold, 110 iPhones 40 drones, and sundry item...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354658&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India Post Payments Bank Crosses the ₹2 Lakh Crore Milestone in Direct Benefit Transf...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354656&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">AIIA-iCAINE Partners with Kerala Startup Mission to Boost Ayurveda Startups</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354633&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">AYUSHEXCIL and NatureFit HealthTech Sign MoU to Take Ayush Products and Services to G...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354629&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Press Release on 416th to 423rd Reports of the Department-related Parliamentary Stand...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354623&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Polavaram National Irrigation Project</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354618&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC, India takes suo motu cognizance of the reported lack of basic road connectivity...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354611&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Sharing of Yamuna River Water Between Rajasthan and Haryana</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354613&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PARLIAMENT QUESTION: Battery Waste Treatment</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354609&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PARLIAMENT QUESTION: Restoration of Forests and Expansion of Green Cover</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354574&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354982&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister of State for Petroleum and Natural Gas, Shri Suresh Gopi, chairs first...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354969&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">The NHRC, India’s Full Commission Jury selects six award-winning films out of 328 ent...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354961&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Highlights of Telecom Subscription Data at the end of November 2026</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354960&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CAQM Sub-Committee on Safeguarding and Enforcement comprehensively reviews action aga...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354957&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">President of India’s Greetings on the Eve of Christmas</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354937&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">India Launches Brics Artists’ Registry Pilot Initiative to Strengthen Cultural Cooper...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354919&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">30 Years of PESA Act Marked with Release of Commemorative Postage Stamp &amp; Launch of P...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354912&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">‘A Major Effort to Bring Indian Heritage to the Fore,’ Says West Bengal CM Shuvendu A...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354908&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Parliament Question: Translation of Publicly Funded Research Into Commercial Applicat...</a></li>
 </ul>
 
 </details>
