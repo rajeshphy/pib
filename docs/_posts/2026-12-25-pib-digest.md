@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-25T15:55:02.524013+00:00
+date: 2026-12-25T19:57:49.513479+00:00
 summary: "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle: DRDO conducts successful deep dive trials of High Endurance Autono..."
-run_time_ist: "9:25PM"
+run_time_ist: "1:27AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 9:25PM</p>
+  <p class="post-meta">Headline Digest: 1:27AM</p>
 
 <ul class="digest-points">
   <li><strong>DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle:</strong> DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2355199&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
@@ -34,7 +34,6 @@ run_time_ist: "9:25PM"
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2355307&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Atal Ji’s Birth Anniversary: Shivraj Singh Chouhan Announces ₹401 Crore for Rural Roa...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2355299&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Vice-President participates in Pinchi Parivartan Samaroha in Bengaluru; highlights Ja...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2355288&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Lok Sabha Speaker Pays Floral Tributes to Mahamana Pandit Madan Mohan Malaviya and Sh...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2355275&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Vice-President calls upon youth to become creators of successful enterprises at Globa...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2355284&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Lok Sabha Speaker Extends Greetings on the Eve of Christmas</a></li>
 </ul>
 
