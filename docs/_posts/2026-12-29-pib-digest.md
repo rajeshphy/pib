@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-29T03:13:31.407358+00:00
-summary: "President of India Presents Seventh National Water Awards: President of India Presents Seventh National Water Awards. Sources: [1]"
-run_time_ist: "8:43AM"
+date: 2026-12-29T07:31:31.643518+00:00
+summary: "Government strengthens measures to curb fraudulent digital lending applications and protect borrowers from exploitation: Government strengthens measures to c..."
+run_time_ist: "1:01PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 8:43AM</p>
+  <p class="post-meta">Headline Digest: 1:01PM</p>
 
 <ul class="digest-points">
-  <li><strong>President of India Presents Seventh National Water Awards:</strong> President of India Presents Seventh National Water Awards.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2355911&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>PRESIDENT OF INDIA to visit Uttarakhand and Odisha from December 29 to January 2:</strong> PRESIDENT OF INDIA to visit Uttarakhand and Odisha from December 29 to January 2.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356289&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Prime Minister chairs meeting with the Economic Advisory Council to the Prime Ministe...:</strong> Prime Minister chairs meeting with the Economic Advisory Council to the Prime Ministe....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356260&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Viksit Bharat Yuva Samvad – Nari Shakti Edition concludes across all 75 districts of ...:</strong> Viksit Bharat Yuva Samvad – Nari Shakti Edition concludes across all 75 districts of ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356256&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Field Officers of CLC(C) undergo Industrial Technology Exposure Programmes at Jamnaga...:</strong> Field Officers of CLC(C) undergo Industrial Technology Exposure Programmes at Jamnaga....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356222&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Government strengthens measures to curb fraudulent digital lending applications and protect borrowers from exploitation:</strong> Government strengthens measures to curb fraudulent digital lending applications and protect borrowers from exploitation.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356125&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Strengthening India’s Energy Security through Infrastructure and Innovation:</strong> Strengthening India’s Energy Security through Infrastructure and Innovation.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356340&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Prime Minister shares Sanskrit Subhashitam emphasising truth as the greatest strength...:</strong> Prime Minister shares Sanskrit Subhashitam emphasising truth as the greatest strength....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356335&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Online Platform Obligations Must Be Proportionate to Their Impact on Society: Shri As...:</strong> Online Platform Obligations Must Be Proportionate to Their Impact on Society: Shri As....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356332&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>A Safe Digital Space Must Also Respect Citizens’ Privacy and Freedom: Shri Ashwini Va...:</strong> A Safe Digital Space Must Also Respect Citizens’ Privacy and Freedom: Shri Ashwini Va....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356331&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,11 +27,16 @@ run_time_ist: "8:43AM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2355911&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">President of India Presents Seventh National Water Awards</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356125&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Government strengthens measures to curb fraudulent digital lending applications and protect borrowers from exploitation</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356340&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Strengthening India’s Energy Security through Infrastructure and Innovation</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356335&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister shares Sanskrit Subhashitam emphasising truth as the greatest strength...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356332&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Online Platform Obligations Must Be Proportionate to Their Impact on Society: Shri As...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356331&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">A Safe Digital Space Must Also Respect Citizens’ Privacy and Freedom: Shri Ashwini Va...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356329&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Online Platforms Must Strengthen Safeguards to Protect Elderly Citizens from Digital ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356319&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">New Paint Testing Laboratory at NTH Jaipur to Strengthen Quality Assurance and Suppor...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356289&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PRESIDENT OF INDIA to visit Uttarakhand and Odisha from December 29 to January 2</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356260&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister chairs meeting with the Economic Advisory Council to the Prime Ministe...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356256&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Viksit Bharat Yuva Samvad – Nari Shakti Edition concludes across all 75 districts of ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356222&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Field Officers of CLC(C) undergo Industrial Technology Exposure Programmes at Jamnaga...</a></li>
 </ul>
 
 </details>
