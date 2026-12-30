@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-30T01:37:28.063641+00:00
+date: 2026-12-30T06:58:17.308515+00:00
 summary: "DRDO successfully flighttests advanced version of Pinaka Long Range Guided Rocket: DRDO successfully flighttests advanced version of Pinaka Long Range Guided..."
-run_time_ist: "7:07AM"
+run_time_ist: "12:28PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 7:07AM</p>
+  <p class="post-meta">Headline Digest: 12:28PM</p>
 
 <ul class="digest-points">
   <li><strong>DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket:</strong> DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356769&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>ICG Ships ‘PARAKRAM’ &amp; ‘PRASHAST’ Launched at MDL, Mumbai, Strengthening Indigenous M...:</strong> ICG Ships ‘PARAKRAM’ &amp; ‘PRASHAST’ Launched at MDL, Mumbai, Strengthening Indigenous M....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356832&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>President of India Graces Convocation Ceremony of Biju Patnaik University of Technolo...:</strong> President of India Graces Convocation Ceremony of Biju Patnaik University of Technolo....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356809&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Iaf Launches Hadr Operations Across Avalanche-affected Areas of Kashmir and Ladakh:</strong> Iaf Launches Hadr Operations Across Avalanche-affected Areas of Kashmir and Ladakh.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356753&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>CAQM Chairperson chairs SuVaS Steering Committee meeting; Calls for Translating Scien...:</strong> CAQM Chairperson chairs SuVaS Steering Committee meeting; Calls for Translating Scien....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356717&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Q...:</strong> NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Q....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356881&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>KVIC records over ₹32,505 Crore in Khadi Sales between 2021-22 to 2025-26; Supports o...:</strong> KVIC records over ₹32,505 Crore in Khadi Sales between 2021-22 to 2025-26; Supports o....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356866&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>MY Bharat mobilises over 60,000 participants across 30 States/UTs during Week 15 of &#x27;...:</strong> MY Bharat mobilises over 60,000 participants across 30 States/UTs during Week 15 of &#x27;....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356864&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Shram Samvad – District-Level Capacity-Building and Awareness Programmes on Labour Co...:</strong> Shram Samvad – District-Level Capacity-Building and Awareness Programmes on Labour Co....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356863&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -28,15 +28,15 @@ run_time_ist: "7:07AM"
 
 <ul class="source-list">
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356769&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356881&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NMC Proposes Raising Medical Faculty Age Limit to 75 Years to Support Expansion and Q...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356866&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">KVIC records over ₹32,505 Crore in Khadi Sales between 2021-22 to 2025-26; Supports o...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356864&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">MY Bharat mobilises over 60,000 participants across 30 States/UTs during Week 15 of &#x27;...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356863&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Shram Samvad – District-Level Capacity-Building and Awareness Programmes on Labour Co...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356855&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">IPFT Organises Farmer Awareness Programme in Palwal to Promote Safe and Judicious Use...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356852&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">The Railways (Amendment) Bill, 2026: Enabling Rail Infrastructure and Strengthening P...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356832&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">ICG Ships ‘PARAKRAM’ &amp; ‘PRASHAST’ Launched at MDL, Mumbai, Strengthening Indigenous M...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356845&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">During Question Hour in the Lok Sabha, Union Minister Shri Shivraj Singh Chouhan stro...</a></li>
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356809&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">President of India Graces Convocation Ceremony of Biju Patnaik University of Technolo...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356753&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Iaf Launches Hadr Operations Across Avalanche-affected Areas of Kashmir and Ladakh</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356717&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CAQM Chairperson chairs SuVaS Steering Committee meeting; Calls for Translating Scien...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356715&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Atal Pension Yojana Crosses Historic Milestone with Gross Enrolments Surpassing 10 Cr...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356704&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHRC, India takes suo motu cognizance of the reported deaths of seven persons and inj...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356705&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Shri Manohar Lal Chairs Parliamentary Consultative Committee Meeting on Pradhan Mantr...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356699&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Education Minister says that we must create a learning environment that support...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2356694&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Lok Sabha Speaker Releases Commemorative Postage Stamp in Memory of Shri K. R. Malkan...</a></li>
 </ul>
 
 </details>
