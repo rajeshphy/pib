@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-31T11:25:46.515637+00:00
-summary: "Winter Session of Parliament Adjourns SineDie: Winter Session of Parliament Adjourns SineDie. Sources: [1]"
-run_time_ist: "4:55PM"
+date: 2026-12-31T16:39:35.859829+00:00
+summary: "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027: UIDAI Extends Waiver of Charges for Email Address..."
+run_time_ist: "10:09PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 4:55PM</p>
+  <p class="post-meta">Headline Digest: 10:09PM</p>
 
 <ul class="digest-points">
-  <li><strong>Winter Session of Parliament Adjourns Sine-Die:</strong> Winter Session of Parliament Adjourns Sine-Die.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357125&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Union Minister for Information &amp; Broadcasting Shri Ashwini Vaishnaw Unveils Governmen...:</strong> Union Minister for Information &amp; Broadcasting Shri Ashwini Vaishnaw Unveils Governmen....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357730&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>National Review Meeting for PRAGATI-50:</strong> National Review Meeting for PRAGATI-50.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357725&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Central Assistance of Rs 6,186.96 Crore Released under Post-Matric Scholarship Scheme...:</strong> Central Assistance of Rs 6,186.96 Crore Released under Post-Matric Scholarship Scheme....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357719&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Monthly Review of Accounts of Government of India up to November 2026(FY 2026-27):</strong> Monthly Review of Accounts of Government of India up to November 2026(FY 2026-27).<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357716&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027:</strong> UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357751&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Delhi Railway Network Set for Major Expansion, 200 Additional Trains Planned Over Nex...:</strong> Delhi Railway Network Set for Major Expansion, 200 Additional Trains Planned Over Nex....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357861&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Hon’ble President of India to Flag Off Badampahad-Puri Express and Inaugurate Redevel...:</strong> Hon’ble President of India to Flag Off Badampahad-Puri Express and Inaugurate Redevel....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357860&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>National Zoological Park thanks Over 21 Lakh Visitors for their support in 2026, welc...:</strong> National Zoological Park thanks Over 21 Lakh Visitors for their support in 2026, welc....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357859&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>CAQM&#x27;s 146th Enforcement Task Force Meeting Reviews Enforcement Actions and Complianc...:</strong> CAQM&#x27;s 146th Enforcement Task Force Meeting Reviews Enforcement Actions and Complianc....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357858&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "4:55PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357125&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Winter Session of Parliament Adjourns Sine-Die</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357730&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister for Information &amp; Broadcasting Shri Ashwini Vaishnaw Unveils Governmen...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357725&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Review Meeting for PRAGATI-50</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357719&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Central Assistance of Rs 6,186.96 Crore Released under Post-Matric Scholarship Scheme...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357716&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Monthly Review of Accounts of Government of India up to November 2026(FY 2026-27)</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357712&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Department of Food &amp; Public Distribution: YEAR END REVIEW - 2026</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357710&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NLMC issues RFP for e-auction of 17 residential properties in prime locations of New...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357696&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Government Strengthens Deep Tech Startup Ecosystem</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357695&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PLI Schemes Drive Seven-Fold Growth in Electronics Production and 11-Fold Rise in Ex...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357664&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Back Series of National Accounts Estimates for the base year 2022–23</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357751&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357861&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Delhi Railway Network Set for Major Expansion, 200 Additional Trains Planned Over Nex...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357860&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Hon’ble President of India to Flag Off Badampahad-Puri Express and Inaugurate Redevel...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357859&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Zoological Park thanks Over 21 Lakh Visitors for their support in 2026, welc...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357858&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CAQM&#x27;s 146th Enforcement Task Force Meeting Reviews Enforcement Actions and Complianc...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357856&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">2026: Delhi Records Lowest Average AQI (187) Since 2018, except for COVID Year 2020; ...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357852&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Vice-President Calls for collective efforts to realise the vision of Viksit Bharat @2...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357851&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister expresses grief over the demise of Dr. Bhartiben Bhatt, recalls her co...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357841&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Hostels Will Play a Pivotal Role in Fulfilling Girls’ Dreams of Higher Education: Uni...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357822&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">IIMC Announces PhD Admissions for Academic Session 2026-27; Applications will Open on...</a></li>
 </ul>
 
 </details>
