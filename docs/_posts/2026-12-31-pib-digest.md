@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-31T07:02:14.098356+00:00
+date: 2026-12-31T11:25:46.515637+00:00
 summary: "Winter Session of Parliament Adjourns SineDie: Winter Session of Parliament Adjourns SineDie. Sources: [1]"
-run_time_ist: "12:32PM"
+run_time_ist: "4:55PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 12:32PM</p>
+  <p class="post-meta">Headline Digest: 4:55PM</p>
 
 <ul class="digest-points">
   <li><strong>Winter Session of Parliament Adjourns Sine-Die:</strong> Winter Session of Parliament Adjourns Sine-Die.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357125&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Union Minister Shri Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalk...:</strong> Union Minister Shri Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalk....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357556&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Three-Tier Grievance Redressal System Proposed, with Courts as the Last Resort:</strong> Three-Tier Grievance Redressal System Proposed, with Courts as the Last Resort.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357553&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Self-Regulation is One of the Foundational Principles of Online Safety: Shri Ashwini ...:</strong> Self-Regulation is One of the Foundational Principles of Online Safety: Shri Ashwini ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357552&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Union Health Minister Shri J.P. Nadda&#x27;s Sustained Push for Nasha Mukt Bharat by 2029:...:</strong> Union Health Minister Shri J.P. Nadda&#x27;s Sustained Push for Nasha Mukt Bharat by 2029:....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357535&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Union Minister for Information &amp; Broadcasting Shri Ashwini Vaishnaw Unveils Governmen...:</strong> Union Minister for Information &amp; Broadcasting Shri Ashwini Vaishnaw Unveils Governmen....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357730&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>National Review Meeting for PRAGATI-50:</strong> National Review Meeting for PRAGATI-50.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357725&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Central Assistance of Rs 6,186.96 Crore Released under Post-Matric Scholarship Scheme...:</strong> Central Assistance of Rs 6,186.96 Crore Released under Post-Matric Scholarship Scheme....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357719&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>Monthly Review of Accounts of Government of India up to November 2026(FY 2026-27):</strong> Monthly Review of Accounts of Government of India up to November 2026(FY 2026-27).<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357716&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -28,15 +28,15 @@ run_time_ist: "12:32PM"
 
 <ul class="source-list">
   <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357125&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Winter Session of Parliament Adjourns Sine-Die</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357556&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Shri Ashwini Vaishnaw Calls for Stronger Safeguards Against Cyberstalk...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357553&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Three-Tier Grievance Redressal System Proposed, with Courts as the Last Resort</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357552&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Self-Regulation is One of the Foundational Principles of Online Safety: Shri Ashwini ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357535&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Health Minister Shri J.P. Nadda&#x27;s Sustained Push for Nasha Mukt Bharat by 2029:...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357496&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CCI approves the proposed acquisition of shareholding held by Lightrock Growth Fund I...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357497&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">CCI approves the acquisition of a certain interest in SageOne Investment Managers LLP...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357415&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Indian Army Continues Intensive Avalanche Rescue and Relief Operations at Minamarg, D...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357412&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Indian Air Force Continues Intensive Hadr Operations in Kashmir and Ladakh; 195 Civil...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357378&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Rs 90.65 Lakh Sanctioned and Released under SMILE-Beggary Sub-Scheme for Rehabilitati...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357730&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister for Information &amp; Broadcasting Shri Ashwini Vaishnaw Unveils Governmen...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357725&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">National Review Meeting for PRAGATI-50</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357719&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Central Assistance of Rs 6,186.96 Crore Released under Post-Matric Scholarship Scheme...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357716&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Monthly Review of Accounts of Government of India up to November 2026(FY 2026-27)</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357712&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Department of Food &amp; Public Distribution: YEAR END REVIEW - 2026</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357710&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NLMC issues RFP for e-auction of 17 residential properties in prime locations of New...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357696&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Government Strengthens Deep Tech Startup Ecosystem</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357695&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">PLI Schemes Drive Seven-Fold Growth in Electronics Production and 11-Fold Rise in Ex...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357664&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Back Series of National Accounts Estimates for the base year 2022–23</a></li>
 </ul>
 
 </details>
