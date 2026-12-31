@@ -1,14 +1,14 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2026-12-31T16:39:35.859829+00:00
+date: 2026-12-31T20:58:14.376599+00:00
 summary: "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027: UIDAI Extends Waiver of Charges for Email Address..."
-run_time_ist: "10:09PM"
+run_time_ist: "2:28AM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 10:09PM</p>
+  <p class="post-meta">Headline Digest: 2:28AM</p>
 
 <ul class="digest-points">
   <li><strong>UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027:</strong> UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357751&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
