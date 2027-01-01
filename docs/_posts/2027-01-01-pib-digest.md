@@ -1,21 +1,21 @@
 ---
 layout: default
 title: "PIB Regional Updates"
-date: 2027-01-01T11:40:13.611320+00:00
-summary: "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027: UIDAI Extends Waiver of Charges for Email Address..."
-run_time_ist: "5:10PM"
+date: 2027-01-01T16:52:23.940449+00:00
+summary: "Registrations open for the tenth edition of Pariksha Pe Charcha 2027: Registrations open for the tenth edition of Pariksha Pe Charcha 2027. Sources: [1]"
+run_time_ist: "10:22PM"
 ---
 
 <article class="digest-post">
   <a class="back-link" href="{{ '/' | relative_url }}">PIB Brief</a>
-  <p class="post-meta">Headline Digest: 5:10PM</p>
+  <p class="post-meta">Headline Digest: 10:22PM</p>
 
 <ul class="digest-points">
-  <li><strong>UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027:</strong> UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357751&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
-  <li><strong>Union Minister Ashwini Vaishnaw Emphasises the Need to Restore Trust in the Digital E...:</strong> Union Minister Ashwini Vaishnaw Emphasises the Need to Restore Trust in the Digital E....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358188&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
-  <li><strong>Union Minister Ashwini Vaishnaw Stresses Need for Expert Guidance in Shaping Children...:</strong> Union Minister Ashwini Vaishnaw Stresses Need for Expert Guidance in Shaping Children....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358187&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
-  <li><strong>Giving Citizens a Voice in Digital Space: Shri Ashwini Vaishnaw Calls for a Stronger ...:</strong> Giving Citizens a Voice in Digital Space: Shri Ashwini Vaishnaw Calls for a Stronger ....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358186&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
-  <li><strong>Members of a Delegation of Non-Gazetted Staff Union of the India Meteorological Depar...:</strong> Members of a Delegation of Non-Gazetted Staff Union of the India Meteorological Depar....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358174&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
+  <li><strong>Registrations open for the tenth edition of Pariksha Pe Charcha 2027:</strong> Registrations open for the tenth edition of Pariksha Pe Charcha 2027.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358094&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 1</a></span></li>
+  <li><strong>Indian Air Force Continues Sustained Hadr Operations in Gurez and Kargil Sectors:</strong> Indian Air Force Continues Sustained Hadr Operations in Gurez and Kargil Sectors.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358371&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 2</a></span></li>
+  <li><strong>Union Minister Dr. Virendra Kumar Inaugurates ‘Samajik Adhikarita Shivir’ in Ludhiana:</strong> Union Minister Dr. Virendra Kumar Inaugurates ‘Samajik Adhikarita Shivir’ in Ludhiana.<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358364&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 3</a></span></li>
+  <li><strong>Union Sports Minister Dr. Mansukh Mandaviya and Meghalaya Chief Minister Conrad K. Sa...:</strong> Union Sports Minister Dr. Mansukh Mandaviya and Meghalaya Chief Minister Conrad K. Sa....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358330&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 4</a></span></li>
+  <li><strong>IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Month...:</strong> IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Month....<span class="source-chips"><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358314&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Source 5</a></span></li>
 </ul>
 
 <section class="source-note">
@@ -27,16 +27,16 @@ run_time_ist: "5:10PM"
 <summary>Headlines considered</summary>
 
 <ul class="source-list">
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2357751&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358188&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Ashwini Vaishnaw Emphasises the Need to Restore Trust in the Digital E...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358187&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Ashwini Vaishnaw Stresses Need for Expert Guidance in Shaping Children...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358186&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Giving Citizens a Voice in Digital Space: Shri Ashwini Vaishnaw Calls for a Stronger ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358174&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Members of a Delegation of Non-Gazetted Staff Union of the India Meteorological Depar...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358167&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister of State Smt. Raksha Khadse Chairs Review Meeting at RGNIYD; Calls for...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358166&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Government of India extends Customs Duty Exemption on Cotton imports up to 30th June ...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358158&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">NHAI Rejects Abnormally Low Bid for Bar–Bilara–Jodhpur Highway Maintenance Contract t...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358155&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances...</a></li>
-  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358126&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Depar...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358094&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Registrations open for the tenth edition of Pariksha Pe Charcha 2027</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358371&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Indian Air Force Continues Sustained Hadr Operations in Gurez and Kargil Sectors</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358364&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Dr. Virendra Kumar Inaugurates ‘Samajik Adhikarita Shivir’ in Ludhiana</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358330&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Sports Minister Dr. Mansukh Mandaviya and Meghalaya Chief Minister Conrad K. Sa...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358314&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Month...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358303&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">428 Scheduled Caste Youth Enrolled in Skill Development Training Programmes in Kerala...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358301&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Prime Minister thanks Bangladesh PM Tarique Rahman for New Year greetings, reiterates...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358288&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Proposed revision of third-party motor insurance to reward responsible driving and st...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358285&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Union Minister Dr. Virendra Kumar Emphasises Safety, Dignity and Empowerment of Safai...</a></li>
+  <li><a href="https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2358273&amp;lang=1&amp;reg=48" target="_blank" rel="noopener noreferrer">Five Cheetah Cubs Born at Kuno National Park on New Year’s Day; India’s Cheetah Popul...</a></li>
 </ul>
 
 </details>
